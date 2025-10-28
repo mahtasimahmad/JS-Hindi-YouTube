@@ -1,0 +1,1 @@
+console.log("Life is a journey to be experienced")
